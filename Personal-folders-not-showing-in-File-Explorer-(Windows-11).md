@@ -2,9 +2,9 @@
 The default user folders (Downloads, Pictures, Videos, Documents, etc.) disappeared from the File Explorer navigation panel in Windows. Attempting to pin these folders to Quick Access either did nothing or resulted in errors.
 
 # Symptoms
-• Downloads, Images, Videos, and other folders did not appear in the left navigation panel.
-• Clicking “Pin to Quick Access” did nothing.
-• Explorer no longer showed user folders under “This PC.”
+* Downloads, Images, Videos, and other folders did not appear in the left navigation panel.
+* Clicking “Pin to Quick Access” did nothing.
+* Explorer no longer showed user folders under “This PC.”
 
 <img width="783" height="521" alt="Captura de pantalla 2025-12-18 180006" src="https://github.com/user-attachments/assets/85409367-a3b3-4ffa-8340-7297788fd533" />
 
@@ -15,11 +15,11 @@ A corruption issue in the File Explorer cache for Quick Access and user folder p
 
 1. Press: Windows + R
 
-2. Type: %AppData%\Microsoft\Windows\Recent\AutomaticDestinations
+1. Type: %AppData%\Microsoft\Windows\Recent\AutomaticDestinations
 
-3. Delete all files inside the folder
+1. Delete all files inside the folder
 
-4. Restart File Explorer or reboot Windows immediately
+1. Restart File Explorer or reboot Windows immediately
 
 # Result
 User folders can be pinned, displayed, and managed normally again within File Explorer.
